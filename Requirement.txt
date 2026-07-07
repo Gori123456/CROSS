@@ -1,0 +1,49 @@
+For activate the python virtual environment.
+
+-> d:\CROSS_AUTOMATION\venv\Scripts\activate.bat
+
+
+For OK Click :
+
+AcceleratorKey	Property does not exist
+AccessKey	Alt+o
+AnnotationPattern.AnnotationTypeId	Property does not exist
+AriaProperties	Property does not exist
+AriaRole	Property does not exist
+AutomationId	4
+BoundingRectangle	[l=1011,t=440,r=1078,b=467]
+ClassName	ThunderRT6CommandButton
+ControlType	Button(50000)
+Culture	0
+FillType	0
+FrameworkId	Win32
+HasKeyboardFocus	False
+HeadingLevel	HeadingLevel_None (80050)
+HelpText	Property does not exist
+IsContentElement	True
+IsControlElement	True
+IsDataValidForForm	False
+IsDialog	False
+IsEnabled	True
+IsKeyboardFocusable	True
+IsOffscreen	False
+IsPassword	False
+IsPeripheral	False
+IsRequiredForForm	False
+LegacyIAccessiblePattern.ChildId	0
+LegacyIAccessiblePattern.DefaultAction	Press
+LegacyIAccessiblePattern.KeyboardShortcut	Alt+o
+LegacyIAccessiblePattern.Name	Ok
+LegacyIAccessiblePattern.Role	ROLE_SYSTEM_PUSHBUTTON(43)
+LegacyIAccessiblePattern.State	1048832
+LiveSetting	0
+LocalizedControlType	button
+LogicalSize	[w=67,h=27]
+Name	Ok
+NativeWindowHandle	2034264
+OptimizeForVisualContent	False
+Orientation	None(0)
+ProcessId	27520
+ProviderDescription	[pid:26164,providerId:0x1F0A58 Main:Nested [pid:27520,providerId:0x1F0A58 Annotation(parent link):Microsoft: Annotation Proxy (unmanaged:uiautomationcore.dll); Main:Microsoft: MSAA Proxy (unmanaged:uiautomationcore.dll)]; Hwnd(parent link):Microsoft: HWND Proxy (unmanaged:UIAutomationCore.dll)]
+RuntimeId	[2A,1F0A58]
+VisualEffects	0

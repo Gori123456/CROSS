@@ -1,0 +1,109 @@
+{
+  "app_path": "D:\\Cross\\Cross.exe",
+  "backend": "uia",
+  "main_file_path": "D:\\REPORTS\\REPORTS\\1\\38600",
+  "login_steps": [
+    {
+      "description": "Enter Username",
+      "control_type": "Edit",
+      "automation_id": "4",
+      "action": "type_keys",
+      "value": "JATIN"
+    },
+    {
+      "description": "Enter Password",
+      "control_type": "Edit",
+      "automation_id": "1",
+      "action": "type_keys",
+      "value": "123456"
+    },
+    {
+      "description": "Click OK Button",
+      "control_type": "Button",
+      "automation_id": "3",
+      "action": "click"
+    }
+  ],
+  "administration_steps": [
+    {
+      "description": "Click Administration Menu Item",
+      "name": "Administration",
+      "control_type": "MenuItem",
+      "action": "click"
+    },
+    {
+      "description": "Click Utilities Menu Item",
+      "name": "Utilities",
+      "control_type": "MenuItem",
+      "action": "click"
+    },
+    {
+      "description": "Click Import Menu Item",
+      "automation_id": "226",
+      "control_type": "MenuItem",
+      "action": "click"
+    },
+    {
+      "description": "Switch to Selected File Tab",
+      "control_type": "Pane",
+      "class_name": "SSTabCtlWndClass",
+      "action": "switch_tab"
+    },
+    {
+      "description": "Select Type from Red Dropdown",
+      "automation_id": "3",
+      "control_type": "ComboBox",
+      "action": "select_dropdown",
+      "value": "UDIFF"
+    },
+    {
+      "description": "Select Client Name from Yellow Dropdown",
+      "automation_id": "19",
+      "control_type": "ComboBox",
+      "action": "select_dropdown",
+      "value": "Client Master (CLN_MSTR_*.csv)"
+    },
+    {
+      "description": "Click and type into Date input mask control",
+      "control_type": "Edit",
+      "class_name": "MSMaskWndClass",
+      "class_occurrence_index": 0,
+      "action": "type_date",
+      "value": "22062026"
+    },
+    {
+      "description": "Click Browse Button",
+      "automation_id": "18",
+      "control_type": "Button",
+      "action": "click_browse",
+      "target_folder": "22Jun2026",
+      "target_file_pattern": "CLN_MSTR_"
+    },
+    {
+      "description": "Click Final Import Button",
+      "automation_id": "15",
+      "control_type": "Button",
+      "action": "click_import"
+    },
+    {
+      "description": "Wait for Data Table Grid to Load",
+      "class_name": "MSHFlexGridWndClass",
+      "control_type": "Pane",
+      "action": "wait_for_table"
+    },
+    {
+      "description": "Click OK Button to Confirm Import",
+      "automation_id": "4",
+      "name": "Ok",
+      "control_type": "Button",
+      "action": "click_ok"
+    },
+    {
+      "description": "Click Window Exit Close Button",
+      "automation_id": "Close",
+      "name": "Close",
+      "control_type": "Button",
+      "action": "click_close"
+    }
+  ]
+}

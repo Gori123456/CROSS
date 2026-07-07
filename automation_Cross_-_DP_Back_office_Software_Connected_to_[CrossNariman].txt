@@ -1,0 +1,90 @@
+FULL AUTOMATION ID & STRUCTURE INSPECTOR
+Generated: 2026-07-07 09:59:07
+Target Window: Cross - DP Back office Software Connected to  [CrossNariman] IN [DESKTOP-RAN971J] 
+Process: Cross.exe
+Selected Backend: uia
+★ = Has usable locator (AutomationId or ControlId)   <<< = Highly usable locator target
+==============================================================================================================
+
+[★] AutomationId='' | ControlId=36962529 | ClassOccurrenceIndex=0 | Name='Cross - DP Back office Software Connected to  [CrossNariman] IN [DESKTOP-RAN971J] ' | ControlType='Window' | ClassName='ThunderRT6MDIForm' | Rect=(L-8,T-8,R1374,B728) <<<
+    [★] AutomationId='3244' | ControlId=3244 | ClassOccurrenceIndex=0 | Name='Workspace' | ControlType='Pane' | ClassName='MDIClient' | Rect=(L0,T67,R1366,B695) <<<
+        [★] AutomationId='32769' | ControlId=32769 | ClassOccurrenceIndex=0 | Name='Import File' | ControlType='Window' | ClassName='ThunderRT6FormDC' | Rect=(L819,T63,R1355,B486) <<<
+            [★] AutomationId='1' | ControlId=1 | ClassOccurrenceIndex=0 | Name='' | ControlType='Group' | ClassName='ThunderRT6Frame' | Rect=(L827,T420,R1347,B482) <<<
+                [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=0 | Name='' | ControlType='Pane' | ClassName='StatusBar20WndClass' | Rect=(L831,T454,R1343,B477)
+                [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=0 | Name='Progress Bar' | ControlType='Pane' | ClassName='ProgressBar20WndClass' | Rect=(L830,T428,R1345,B452)
+            [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=0 | Name='' | ControlType='Pane' | ClassName='SSTabCtlWndClass' | Rect=(L825,T93,R1348,B403)
+                [★] AutomationId='3' | ControlId=3 | ClassOccurrenceIndex=0 | Name='' | ControlType='ComboBox' | ClassName='ThunderRT6ComboBox' | Rect=(L831,T119,R947,B140) <<<
+                    [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='' | ControlType='Text' | ClassName='' | Rect=(L3,T3,R96,B18)
+                    [★] AutomationId='DropDown' | ControlId=None | ClassOccurrenceIndex=1 | Name='Open' | ControlType='Button' | ClassName='' | Rect=(L928,T121,R945,B138) <<<
+                [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=0 | Name='' | ControlType='Pane' | ClassName='MSHFlexGridWndClass' | Rect=(L-4167,T144,R-3662,B354)
+                    [★] AutomationId='NonClientVerticalScrollBar' | ControlId=None | ClassOccurrenceIndex=0 | Name='Vertical' | ControlType='ScrollBar' | ClassName='' | Rect=(L-3681,T146,R-3664,B352) <<<
+                        [★] AutomationId='UpButton' | ControlId=None | ClassOccurrenceIndex=0 | Name='Line up' | ControlType='Button' | ClassName='' | Rect=(L-3681,T146,R-3664,B163) <<<
+                        [★] AutomationId='ScrollbarThumb' | ControlId=None | ClassOccurrenceIndex=1 | Name='Position' | ControlType='Thumb' | ClassName='' | Rect=(L-3681,T163,R-3664,B180) <<<
+                        [★] AutomationId='DownPageButton' | ControlId=None | ClassOccurrenceIndex=2 | Name='Page down' | ControlType='Button' | ClassName='' | Rect=(L-3681,T180,R-3664,B335) <<<
+                        [★] AutomationId='DownButton' | ControlId=None | ClassOccurrenceIndex=3 | Name='Line down' | ControlType='Button' | ClassName='' | Rect=(L-3681,T335,R-3664,B352) <<<
+                [★] AutomationId='4' | ControlId=4 | ClassOccurrenceIndex=0 | Name='Browse' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L-3799,T119,R-3745,B140) <<<
+                [★] AutomationId='5' | ControlId=5 | ClassOccurrenceIndex=0 | Name='' | ControlType='Edit' | ClassName='ThunderRT6TextBox' | Rect=(L-4053,T118,R-3805,B139) <<<
+                [★] AutomationId='6' | ControlId=6 | ClassOccurrenceIndex=0 | Name='' | ControlType='Group' | ClassName='ThunderRT6Frame' | Rect=(L-3838,T357,R-3660,B398) <<<
+                    [★] AutomationId='7' | ControlId=7 | ClassOccurrenceIndex=0 | Name='Search' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L-3778,T367,R-3721,B394) <<<
+                    [★] AutomationId='8' | ControlId=8 | ClassOccurrenceIndex=1 | Name='Close' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L-3721,T367,R-3664,B394) <<<
+                    [★] AutomationId='9' | ControlId=9 | ClassOccurrenceIndex=2 | Name='Import' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L-3836,T367,R-3779,B394) <<<
+                [★] AutomationId='10' | ControlId=10 | ClassOccurrenceIndex=1 | Name='*' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L1316,T117,R1333,B131) <<<
+                [★] AutomationId='11' | ControlId=11 | ClassOccurrenceIndex=0 | Name='Update/Remove Backoffice Email address' | ControlType='CheckBox' | ClassName='ThunderRT6CheckBox' | Rect=(L847,T378,R1088,B391) <<<
+                [★] AutomationId='12' | ControlId=12 | ClassOccurrenceIndex=1 | Name='Update Backoffice Status' | ControlType='CheckBox' | ClassName='ThunderRT6CheckBox' | Rect=(L847,T361,R994,B374) <<<
+                [★] AutomationId='14' | ControlId=14 | ClassOccurrenceIndex=1 | Name='' | ControlType='Group' | ClassName='ThunderRT6Frame' | Rect=(L1146,T344,R1324,B385) <<<
+                    [★] AutomationId='15' | ControlId=15 | ClassOccurrenceIndex=0 | Name='Import' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L1148,T354,R1205,B381) <<<
+                    [★] AutomationId='16' | ControlId=16 | ClassOccurrenceIndex=1 | Name='Close' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L1263,T354,R1320,B381) <<<
+                    [★] AutomationId='17' | ControlId=17 | ClassOccurrenceIndex=2 | Name='Search' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L1206,T354,R1263,B381) <<<
+                [★] AutomationId='18' | ControlId=18 | ClassOccurrenceIndex=2 | Name='Browse' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L1200,T168,R1255,B189) <<<
+                [★] AutomationId='19' | ControlId=19 | ClassOccurrenceIndex=1 | Name='' | ControlType='ComboBox' | ClassName='ThunderRT6ComboBox' | Rect=(L947,T119,R1197,B140) <<<
+                    [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='' | ControlType='Text' | ClassName='' | Rect=(L3,T3,R230,B18)
+                    [★] AutomationId='DropDown' | ControlId=None | ClassOccurrenceIndex=1 | Name='Open' | ControlType='Button' | ClassName='' | Rect=(L1178,T121,R1195,B138) <<<
+                [★] AutomationId='20' | ControlId=20 | ClassOccurrenceIndex=1 | Name='' | ControlType='Edit' | ClassName='ThunderRT6TextBox' | Rect=(L947,T167,R1195,B188) <<<
+                [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=1 | Name='' | ControlType='Pane' | ClassName='MSHFlexGridWndClass' | Rect=(L835,T191,R1326,B335)
+                [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=0 | Name='' | ControlType='Edit' | ClassName='MSMaskWndClass' | Rect=(L947,T143,R1053,B164)
+                [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=1 | Name='' | ControlType='Edit' | ClassName='MSMaskWndClass' | Rect=(L-4125,T360,R-4048,B381)
+            [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='' | ControlType='TitleBar' | ClassName='' | Rect=(L838,T66,R1352,B88)
+                [★] AutomationId='MenuBar' | ControlId=None | ClassOccurrenceIndex=0 | Name='System' | ControlType='MenuBar' | ClassName='' | Rect=(L827,T71,R849,B93) <<<
+                    [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='Document Window' | ControlType='MenuItem' | ClassName='' | Rect=(L827,T71,R849,B93)
+                [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=1 | Name='Minimize' | ControlType='Button' | ClassName='' | Rect=(L1250,T68,R1282,B86)
+                [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=2 | Name='Maximize' | ControlType='Button' | ClassName='' | Rect=(L1284,T68,R1316,B86)
+                [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=3 | Name='Close' | ControlType='Button' | ClassName='' | Rect=(L1318,T68,R1350,B86)
+        [★] AutomationId='32768' | ControlId=32768 | ClassOccurrenceIndex=1 | Name='Cross' | ControlType='Window' | ClassName='ThunderRT6FormDC' | Rect=(L399,T243,R972,B557) <<<
+            [★] AutomationId='1' | ControlId=1 | ClassOccurrenceIndex=0 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L842,T426,R923,B483) <<<
+            [★] AutomationId='2' | ControlId=2 | ClassOccurrenceIndex=1 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L843,T306,R924,B363) <<<
+            [★] AutomationId='3' | ControlId=3 | ClassOccurrenceIndex=2 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L747,T426,R828,B483) <<<
+            [★] AutomationId='4' | ControlId=4 | ClassOccurrenceIndex=3 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L653,T426,R734,B483) <<<
+            [★] AutomationId='5' | ControlId=5 | ClassOccurrenceIndex=4 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L554,T426,R635,B483) <<<
+            [★] AutomationId='6' | ControlId=6 | ClassOccurrenceIndex=5 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L458,T426,R539,B483) <<<
+            [★] AutomationId='7' | ControlId=7 | ClassOccurrenceIndex=6 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L746,T306,R827,B363) <<<
+            [★] AutomationId='8' | ControlId=8 | ClassOccurrenceIndex=7 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L650,T306,R731,B363) <<<
+            [★] AutomationId='9' | ControlId=9 | ClassOccurrenceIndex=8 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L554,T306,R635,B363) <<<
+            [★] AutomationId='10' | ControlId=10 | ClassOccurrenceIndex=9 | Name='' | ControlType='Button' | ClassName='ThunderRT6CommandButton' | Rect=(L458,T306,R539,B363) <<<
+    [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=0 | Name='' | ControlType='Pane' | ClassName='StatusBar20WndClass' | Rect=(L0,T695,R1366,B720)
+    [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=0 | Name='' | ControlType='Pane' | ClassName='Toolbar20WndClass' | Rect=(L0,T43,R1366,B67)
+        [★] AutomationId='1' | ControlId=1 | ClassOccurrenceIndex=0 | Name='' | ControlType='ComboBox' | ClassName='ThunderRT6ComboBox' | Rect=(L892,T45,R979,B66) <<<
+            [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='' | ControlType='Text' | ClassName='' | Rect=(L3,T3,R67,B18)
+            [★] AutomationId='DropDown' | ControlId=None | ClassOccurrenceIndex=1 | Name='Open' | ControlType='Button' | ClassName='' | Rect=(L960,T47,R977,B64) <<<
+        [★] AutomationId='2' | ControlId=2 | ClassOccurrenceIndex=0 | Name='' | ControlType='Edit' | ClassName='ThunderRT6TextBox' | Rect=(L862,T48,R891,B67) <<<
+        [★] AutomationId='3' | ControlId=3 | ClassOccurrenceIndex=1 | Name='' | ControlType='Edit' | ClassName='ThunderRT6TextBox' | Rect=(L650,T48,R749,B67) <<<
+        [★] AutomationId='4' | ControlId=4 | ClassOccurrenceIndex=1 | Name='' | ControlType='ComboBox' | ClassName='ThunderRT6ComboBox' | Rect=(L752,T45,R835,B66) <<<
+            [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='' | ControlType='Text' | ClassName='' | Rect=(L3,T3,R63,B18)
+            [★] AutomationId='DropDown' | ControlId=None | ClassOccurrenceIndex=1 | Name='Open' | ControlType='Button' | ClassName='' | Rect=(L816,T47,R833,B64) <<<
+        [ ] AutomationId='' | ControlId=0 | ClassOccurrenceIndex=0 | Name='' | ControlType='Pane' | ClassName='msvb_lib_toolbar' | Rect=(L0,T45,R1366,B67)
+    [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='' | ControlType='TitleBar' | ClassName='' | Rect=(L16,T-5,R1366,B23)
+        [★] AutomationId='MenuBar' | ControlId=None | ClassOccurrenceIndex=0 | Name='System' | ControlType='MenuBar' | ClassName='' | Rect=(L0,T0,R22,B22) <<<
+            [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='System' | ControlType='MenuItem' | ClassName='' | Rect=(L0,T0,R22,B22)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=1 | Name='Minimize' | ControlType='Button' | ClassName='' | Rect=(L1225,T0,R1272,B22)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=2 | Name='Restore' | ControlType='Button' | ClassName='' | Rect=(L1272,T0,R1318,B22)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=3 | Name='Close' | ControlType='Button' | ClassName='' | Rect=(L1318,T0,R1366,B22)
+    [★] AutomationId='MenuBar' | ControlId=None | ClassOccurrenceIndex=1 | Name='Application' | ControlType='MenuBar' | ClassName='' | Rect=(L0,T23,R1366,B42) <<<
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=0 | Name='Cross' | ControlType='MenuItem' | ClassName='' | Rect=(L0,T23,R43,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=1 | Name='Clients' | ControlType='MenuItem' | ClassName='' | Rect=(L43,T23,R93,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=2 | Name='Settlements' | ControlType='MenuItem' | ClassName='' | Rect=(L93,T23,R169,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=3 | Name='Bills' | ControlType='MenuItem' | ClassName='' | Rect=(L169,T23,R204,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=4 | Name='Slip Maintenance' | ControlType='MenuItem' | ClassName='' | Rect=(L204,T23,R309,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=5 | Name='Accounts' | ControlType='MenuItem' | ClassName='' | Rect=(L309,T23,R373,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=6 | Name='Reports' | ControlType='MenuItem' | ClassName='' | Rect=(L373,T23,R427,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=7 | Name='Administration' | ControlType='MenuItem' | ClassName='' | Rect=(L427,T23,R520,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=8 | Name='Masters' | ControlType='MenuItem' | ClassName='' | Rect=(L520,T23,R575,B42)
+        [ ] AutomationId='' | ControlId=None | ClassOccurrenceIndex=9 | Name='Help' | ControlType='MenuItem' | ClassName='' | Rect=(L575,T23,R614,B42)

@@ -1,0 +1,190 @@
+FULL NATIVE MENU DUMP (all levels, no clicking required)
+Generated: 2026-07-03 11:32:16
+Target Window: Cross - DP Back office Software Connected to  [CrossNariman] IN [DESKTOP-RAN971J] 
+Process: Cross.exe
+★ = Leaf item with real CommandId (usable for automation)
+====================================================================================================
+
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [★] Text='' | CommandId=2 | Path='' <<<
+    [★] Text='' | CommandId=3 | Path='' <<<
+    [★] Text='' | CommandId=4 | Path='' <<<
+    [★] Text='' | CommandId=6 | Path='' <<<
+    [★] Text='' | CommandId=7 | Path='' <<<
+    [★] Text='' | CommandId=8 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [★] Text='' | CommandId=10 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=12 | Path='' <<<
+        [★] Text='' | CommandId=13 | Path='' <<<
+        [★] Text='' | CommandId=14 | Path='' <<<
+        [★] Text='' | CommandId=15 | Path='' <<<
+        [★] Text='' | CommandId=16 | Path='' <<<
+    [★] Text='' | CommandId=18 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=22 | Path='' <<<
+        [★] Text='' | CommandId=23 | Path='' <<<
+    [★] Text='' | CommandId=24 | Path='' <<<
+    [★] Text='' | CommandId=25 | Path='' <<<
+    [★] Text='' | CommandId=26 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [★] Text='' | CommandId=28 | Path='' <<<
+    [★] Text='' | CommandId=29 | Path='' <<<
+    [★] Text='' | CommandId=30 | Path='' <<<
+    [★] Text='' | CommandId=31 | Path='' <<<
+    [★] Text='' | CommandId=32 | Path='' <<<
+    [★] Text='' | CommandId=33 | Path='' <<<
+    [★] Text='' | CommandId=38 | Path='' <<<
+    [★] Text='' | CommandId=39 | Path='' <<<
+    [★] Text='' | CommandId=46 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [★] Text='' | CommandId=64 | Path='' <<<
+    [★] Text='' | CommandId=66 | Path='' <<<
+    [★] Text='' | CommandId=67 | Path='' <<<
+    [★] Text='' | CommandId=68 | Path='' <<<
+    [★] Text='' | CommandId=69 | Path='' <<<
+    [★] Text='' | CommandId=70 | Path='' <<<
+    [★] Text='' | CommandId=81 | Path='' <<<
+    [★] Text='' | CommandId=82 | Path='' <<<
+    [★] Text='' | CommandId=83 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [★] Text='' | CommandId=87 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=93 | Path='' <<<
+        [★] Text='' | CommandId=94 | Path='' <<<
+        [★] Text='' | CommandId=95 | Path='' <<<
+        [★] Text='' | CommandId=96 | Path='' <<<
+        [★] Text='' | CommandId=97 | Path='' <<<
+        [★] Text='' | CommandId=98 | Path='' <<<
+        [★] Text='' | CommandId=99 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=101 | Path='' <<<
+        [★] Text='' | CommandId=102 | Path='' <<<
+        [★] Text='' | CommandId=103 | Path='' <<<
+    [★] Text='' | CommandId=104 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=106 | Path='' <<<
+        [★] Text='' | CommandId=107 | Path='' <<<
+        [★] Text='' | CommandId=108 | Path='' <<<
+    [★] Text='' | CommandId=109 | Path='' <<<
+    [★] Text='' | CommandId=110 | Path='' <<<
+    [★] Text='' | CommandId=111 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=113 | Path='' <<<
+        [★] Text='' | CommandId=114 | Path='' <<<
+        [★] Text='' | CommandId=115 | Path='' <<<
+        [★] Text='' | CommandId=116 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=118 | Path='' <<<
+        [★] Text='' | CommandId=119 | Path='' <<<
+        [★] Text='' | CommandId=120 | Path='' <<<
+        [★] Text='' | CommandId=121 | Path='' <<<
+        [★] Text='' | CommandId=122 | Path='' <<<
+        [★] Text='' | CommandId=123 | Path='' <<<
+        [★] Text='' | CommandId=124 | Path='' <<<
+        [★] Text='' | CommandId=125 | Path='' <<<
+        [★] Text='' | CommandId=126 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=128 | Path='' <<<
+        [★] Text='' | CommandId=129 | Path='' <<<
+        [★] Text='' | CommandId=130 | Path='' <<<
+        [★] Text='' | CommandId=131 | Path='' <<<
+        [★] Text='' | CommandId=132 | Path='' <<<
+        [★] Text='' | CommandId=133 | Path='' <<<
+        [★] Text='' | CommandId=134 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [★] Text='' | CommandId=138 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=140 | Path='' <<<
+        [★] Text='' | CommandId=141 | Path='' <<<
+        [★] Text='' | CommandId=142 | Path='' <<<
+        [★] Text='' | CommandId=143 | Path='' <<<
+        [★] Text='' | CommandId=144 | Path='' <<<
+        [★] Text='' | CommandId=145 | Path='' <<<
+        [★] Text='' | CommandId=146 | Path='' <<<
+        [★] Text='' | CommandId=147 | Path='' <<<
+        [★] Text='' | CommandId=148 | Path='' <<<
+        [★] Text='' | CommandId=149 | Path='' <<<
+        [★] Text='' | CommandId=150 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=152 | Path='' <<<
+        [★] Text='' | CommandId=153 | Path='' <<<
+        [★] Text='' | CommandId=154 | Path='' <<<
+        [★] Text='' | CommandId=155 | Path='' <<<
+        [★] Text='' | CommandId=156 | Path='' <<<
+        [★] Text='' | CommandId=157 | Path='' <<<
+        [★] Text='' | CommandId=158 | Path='' <<<
+        [★] Text='' | CommandId=159 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=175 | Path='' <<<
+        [★] Text='' | CommandId=176 | Path='' <<<
+        [★] Text='' | CommandId=177 | Path='' <<<
+        [★] Text='' | CommandId=178 | Path='' <<<
+        [★] Text='' | CommandId=179 | Path='' <<<
+        [★] Text='' | CommandId=180 | Path='' <<<
+        [★] Text='' | CommandId=181 | Path='' <<<
+        [★] Text='' | CommandId=182 | Path='' <<<
+        [★] Text='' | CommandId=183 | Path='' <<<
+        [★] Text='' | CommandId=184 | Path='' <<<
+        [★] Text='' | CommandId=185 | Path='' <<<
+        [★] Text='' | CommandId=186 | Path='' <<<
+        [★] Text='' | CommandId=187 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=192 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=196 | Path='' <<<
+        [★] Text='' | CommandId=197 | Path='' <<<
+        [★] Text='' | CommandId=198 | Path='' <<<
+        [★] Text='' | CommandId=199 | Path='' <<<
+        [★] Text='' | CommandId=200 | Path='' <<<
+        [★] Text='' | CommandId=201 | Path='' <<<
+        [★] Text='' | CommandId=202 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+            [★] Text='' | CommandId=205 | Path='' <<<
+            [★] Text='' | CommandId=206 | Path='' <<<
+            [★] Text='' | CommandId=207 | Path='' <<<
+            [★] Text='' | CommandId=208 | Path='' <<<
+            [★] Text='' | CommandId=209 | Path='' <<<
+            [★] Text='' | CommandId=210 | Path='' <<<
+            [★] Text='' | CommandId=211 | Path='' <<<
+            [★] Text='' | CommandId=212 | Path='' <<<
+            [★] Text='' | CommandId=213 | Path='' <<<
+        [★] Text='' | CommandId=214 | Path='' <<<
+        [★] Text='' | CommandId=215 | Path='' <<<
+        [★] Text='' | CommandId=216 | Path='' <<<
+        [★] Text='' | CommandId=217 | Path='' <<<
+        [★] Text='' | CommandId=218 | Path='' <<<
+        [★] Text='' | CommandId=219 | Path='' <<<
+        [★] Text='' | CommandId=220 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=226 | Path='' <<<
+        [★] Text='' | CommandId=229 | Path='' <<<
+        [★] Text='' | CommandId=231 | Path='' <<<
+        [★] Text='' | CommandId=232 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=234 | Path='' <<<
+        [★] Text='' | CommandId=235 | Path='' <<<
+        [★] Text='' | CommandId=236 | Path='' <<<
+        [★] Text='' | CommandId=237 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=248 | Path='' <<<
+        [★] Text='' | CommandId=249 | Path='' <<<
+        [★] Text='' | CommandId=250 | Path='' <<<
+    [★] Text='' | CommandId=251 | Path='' <<<
+    [★] Text='' | CommandId=252 | Path='' <<<
+    [★] Text='' | CommandId=253 | Path='' <<<
+    [ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+        [★] Text='' | CommandId=255 | Path='' <<<
+        [★] Text='' | CommandId=256 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [★] Text='' | CommandId=259 | Path='' <<<
+    [★] Text='' | CommandId=260 | Path='' <<<
+    [★] Text='' | CommandId=262 | Path='' <<<
+    [★] Text='' | CommandId=263 | Path='' <<<
+    [★] Text='' | CommandId=264 | Path='' <<<
+    [★] Text='' | CommandId=265 | Path='' <<<
+[ ] Text='' | CommandId=N/A (submenu parent) | Path=''
+    [★] Text='' | CommandId=267 | Path='' <<<
