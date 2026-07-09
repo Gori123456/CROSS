@@ -1,0 +1,36 @@
+2026-07-09 18:15:00 [INFO] automation: Logger initialized. Log file for this execution: D:\CROSS_AUTOMATION\logs\2026-07-09\execution_18-15-00.log
+2026-07-09 18:15:00 [INFO] automation: Running single process only: 'Process_01'
+2026-07-09 18:15:00 [INFO] automation: Launching application: D:\Cross\Cross.exe
+2026-07-09 18:15:06 [INFO] automation: Login window detected successfully.
+2026-07-09 18:15:06 [INFO] automation: Executing Login Step 1: Enter Username
+2026-07-09 18:15:12 [INFO] automation: Executing Login Step 2: Enter Password
+2026-07-09 18:15:17 [INFO] automation: Executing Login Step 3: Click OK Button
+2026-07-09 18:15:19 [INFO] automation: Login sequence completed. Waiting for main application interface...
+2026-07-09 18:15:23 [INFO] automation: === Starting process: 'Process_01' ===
+2026-07-09 18:15:23 [INFO] automation: Processing top-level application menu navigation...
+2026-07-09 18:15:23 [INFO] automation: Resolved JSON action sequence into menu path: Administration -> Utilities -> Import
+2026-07-09 18:15:27 [WARNING] automation: Native menu selection path failed: 
+2026-07-09 18:15:27 [INFO] automation: Safely routing keyboard access trail sequence...
+2026-07-09 18:15:28 [INFO] automation: Menu tree successfully mapped via keyboard trail.
+2026-07-09 18:15:29 [INFO] automation: Executing Tab Switch Step: Switch to Selected File Tab
+2026-07-09 18:15:32 [INFO] automation: Successfully switched to 'Selected File' tab layout view.
+2026-07-09 18:15:33 [INFO] automation: Executing Dropdown Selection Step: Select Type from Red Dropdown
+2026-07-09 18:15:36 [INFO] automation: Successfully selected dropdown item: 'UDIFF'
+2026-07-09 18:15:37 [INFO] automation: Executing Dropdown Selection Step: Select Client Name from Yellow Dropdown
+2026-07-09 18:15:39 [INFO] automation: Successfully selected dropdown item: 'Client Master (CLN_MSTR_*.csv)'
+2026-07-09 18:15:40 [INFO] automation: Executing Date Mask Text Selection Step: Click and type into Date input mask control
+2026-07-09 18:15:46 [INFO] automation: Successfully structured transaction date field to: 22062026
+2026-07-09 18:15:46 [INFO] automation: Executing File Browse and File Dialog Target Step: Click Browse Button
+2026-07-09 18:15:46 [INFO] automation: Screen recording started for import batch 'Process_01_22Jun2026_18-15-46_Client Master (CLN_MSTR_.csv)': D:\CROSS_AUTOMATION\Records\2026-07-09\Process_01_22Jun2026_18-15-46_Client Master (CLN_MSTR_.csv)\recording_18-15-46.mp4
+2026-07-09 18:15:48 [INFO] automation: Browse clicked. Waiting for system file picker dialog layer window...
+2026-07-09 18:15:50 [INFO] automation: Navigating dynamically to base directory path: D:\REPORTS\REPORTS\1\38600
+2026-07-09 18:15:52 [INFO] automation: Actively opening target folder from JSON: '22Jun2026'
+2026-07-09 18:15:55 [ERROR] automation: CRITICAL ERROR: No file matching prefix filter 'CLN_MSTR_' found in folder '22Jun2026'!
+2026-07-09 18:15:55 [INFO] automation: Screen recording stopped and saved for batch 'Process_01_22Jun2026_18-15-46_Client Master (CLN_MSTR_.csv)': D:\CROSS_AUTOMATION\Records\2026-07-09\Process_01_22Jun2026_18-15-46_Client Master (CLN_MSTR_.csv)\recording_18-15-46.mp4
+2026-07-09 18:15:55 [INFO] automation: Screenshot saved: D:\CROSS_AUTOMATION\pages\Output\2026-07-09\Process_01_22Jun2026_18-15-46_Client Master (CLN_MSTR_.csv)\CRITICAL_FILE_NOT_FOUND_18-15-55.png
+2026-07-09 18:15:55 [INFO] automation: Error screenshot captured at: D:\CROSS_AUTOMATION\pages\Output\2026-07-09\Process_01_22Jun2026_18-15-46_Client Master (CLN_MSTR_.csv)\CRITICAL_FILE_NOT_FOUND_18-15-55.png
+2026-07-09 18:16:09 [INFO] automation: Batch report email sent to 'jatingori72@gmail.com'
+2026-07-09 18:16:09 [INFO] automation: Notification alert email dispatched regarding missing source file dependency components.
+2026-07-09 18:16:09 [INFO] automation: Attempting to close browser tab window layer structures...
+2026-07-09 18:16:11 [INFO] automation: Import file workflow browser layout elements closed successfully.
+2026-07-09 18:16:11 [CRITICAL] automation: Terminating total workspace execution stack engine processing flow. Goodbye.

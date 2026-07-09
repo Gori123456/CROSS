@@ -1,0 +1,99 @@
+2026-07-07 14:47:38 [INFO] automation: Logger initialized. Log file for this execution: D:\CROSS_AUTOMATION\logs\2026-07-07\execution_14-47-38.log
+2026-07-07 14:47:38 [INFO] automation: No process specified on the command line - running ALL processes in order: ['Process_01', 'Process_02']
+2026-07-07 14:47:38 [INFO] automation: Launching application: D:\Cross\Cross.exe
+2026-07-07 14:47:44 [INFO] automation: Login window detected successfully.
+2026-07-07 14:47:44 [INFO] automation: Executing Login Step 1: Enter Username
+2026-07-07 14:47:51 [INFO] automation: Executing Login Step 2: Enter Password
+2026-07-07 14:47:58 [INFO] automation: Executing Login Step 3: Click OK Button
+2026-07-07 14:47:59 [INFO] automation: Login sequence completed. Waiting for main application interface...
+2026-07-07 14:48:03 [INFO] automation: === Starting process: 'Process_01' ===
+2026-07-07 14:48:03 [INFO] automation: Processing top-level application menu navigation...
+2026-07-07 14:48:03 [INFO] automation: Resolved JSON action sequence into menu path: Administration -> Utilities -> Import
+2026-07-07 14:48:09 [WARNING] automation: Native menu selection path failed: 
+2026-07-07 14:48:09 [INFO] automation: Safely routing keyboard access trail sequence...
+2026-07-07 14:48:10 [INFO] automation: Menu tree successfully mapped via keyboard trail.
+2026-07-07 14:48:11 [INFO] automation: Executing Tab Switch Step: Switch to Selected File Tab
+2026-07-07 14:48:15 [INFO] automation: Successfully switched to 'Selected File' tab layout view.
+2026-07-07 14:48:16 [INFO] automation: Executing Dropdown Selection Step: Select Type from Red Dropdown
+2026-07-07 14:48:19 [INFO] automation: Successfully selected dropdown item: 'UDIFF'
+2026-07-07 14:48:19 [INFO] automation: Executing Dropdown Selection Step: Select Client Name from Yellow Dropdown
+2026-07-07 14:48:23 [INFO] automation: Successfully selected dropdown item: 'Client Master (CLN_MSTR_*.csv)'
+2026-07-07 14:48:23 [INFO] automation: Executing Date Mask Text Selection Step: Click and type into Date input mask control
+2026-07-07 14:48:30 [INFO] automation: Successfully structured transaction date field to: 22062026
+2026-07-07 14:48:31 [INFO] automation: Executing File Browse and File Dialog Target Step: Click Browse Button
+2026-07-07 14:48:31 [INFO] automation: Screen recording started for import batch 'Process_01_22Jun2026_14-48-31_Client Master (CLN_MSTR_.csv)': D:\CROSS_AUTOMATION\Records\2026-07-07\Process_01_22Jun2026_14-48-31_Client Master (CLN_MSTR_.csv)\recording_14-48-31.mp4
+2026-07-07 14:48:33 [INFO] automation: Browse clicked. Waiting for system file picker dialog layer window...
+2026-07-07 14:48:35 [INFO] automation: Navigating dynamically to base directory path: D:\REPORTS\REPORTS\1\38600
+2026-07-07 14:48:37 [INFO] automation: Actively opening target folder from JSON: '22Jun2026'
+2026-07-07 14:48:40 [INFO] automation: Dynamic match found for pattern 'CLN_MSTR_': 'CLN_MSTR_038600_INCREMENTAL_I_202606220000_999_P0.csv'
+2026-07-07 14:48:40 [INFO] automation: Selecting file control item inside 'Items View' layout container...
+2026-07-07 14:48:41 [INFO] automation: Confirming file selection via native dialogue 'Open' button action.
+2026-07-07 14:48:42 [INFO] automation: Local path targeting complete for item file selection workflow.
+2026-07-07 14:48:43 [INFO] automation: Executing Process Confirmation Target Step: Click Final Import Button
+2026-07-07 14:48:47 [INFO] automation: Successfully requested document structural engine processing via final file Import control.
+2026-07-07 14:48:48 [INFO] automation: Executing Table Loading Verification Step: Wait for Data Table Grid to Load
+2026-07-07 14:48:48 [INFO] automation: Waiting for data grid table initialization...
+2026-07-07 14:48:59 [INFO] automation: Data table successfully loaded and populated with imported values.
+2026-07-07 14:48:59 [INFO] automation: Executing Process Confirmation Target Step: Click OK Button to Confirm Import
+2026-07-07 14:48:59 [INFO] automation: Rooting search down from Global Desktop layer via JSON AutomationID: '4'
+2026-07-07 14:49:08 [WARNING] automation: Element context locked. Injecting global Enter strike fallback... (There are 2 elements that match the criteria {'auto_id': '4', 'control_type': 'Button', 'top_level_only': False, 'backend': 'uia'})
+2026-07-07 14:49:08 [INFO] automation: Successfully dismissed confirmation modal via global pipeline.
+2026-07-07 14:49:09 [INFO] automation: Screen recording stopped and saved for batch 'Process_01_22Jun2026_14-48-31_Client Master (CLN_MSTR_.csv)': D:\CROSS_AUTOMATION\Records\2026-07-07\Process_01_22Jun2026_14-48-31_Client Master (CLN_MSTR_.csv)\recording_14-48-31.mp4
+2026-07-07 14:49:09 [INFO] automation: Screenshot saved: D:\CROSS_AUTOMATION\pages\Output\2026-07-07\Process_01_22Jun2026_14-48-31_Client Master (CLN_MSTR_.csv)\screenshot_14-49-09.png
+2026-07-07 14:49:22 [INFO] automation: Batch report email sent to 'jatingori72@gmail.com'
+2026-07-07 14:49:22 [INFO] automation: Executing Inner Tab Close Step: Click Window Exit Close Button
+2026-07-07 14:49:24 [INFO] automation: Dispatching native hardware mouse click straight onto the tab Close button element...
+2026-07-07 14:49:29 [WARNING] automation: Element click missed ({'auto_id': 'Close', 'title': 'Close', 'control_type': 'Button', 'top_level_only': False, 'parent': <uia_element_info.UIAElementInfo - 'Import File', ThunderRT6FormDC, 3345744>, 'backend': 'uia'}). Sending internal container close shortcut (Ctrl + F4)...
+2026-07-07 14:49:30 [INFO] automation: Sub-window frame dismissed successfully via shortcut routing.
+2026-07-07 14:49:31 [INFO] automation: === Completed process: 'Process_01' ===
+2026-07-07 14:49:31 [INFO] automation: === Starting process: 'Process_02' ===
+2026-07-07 14:49:31 [INFO] automation: Processing top-level application menu navigation...
+2026-07-07 14:49:31 [INFO] automation: Resolved JSON action sequence into menu path: Administration -> Utilities -> Import
+2026-07-07 14:49:37 [WARNING] automation: Native menu selection path failed: 
+2026-07-07 14:49:37 [INFO] automation: Safely routing keyboard access trail sequence...
+2026-07-07 14:49:38 [INFO] automation: Menu tree successfully mapped via keyboard trail.
+2026-07-07 14:49:39 [INFO] automation: Executing Tab Switch Step: Switch to Selected File Tab
+2026-07-07 14:49:43 [INFO] automation: Successfully switched to 'Selected File' tab layout view.
+2026-07-07 14:49:44 [INFO] automation: Executing Dropdown Selection Step: Select Type from Red Dropdown
+2026-07-07 14:49:47 [INFO] automation: Successfully selected dropdown item: 'UDIFF'
+2026-07-07 14:49:47 [INFO] automation: Executing Dropdown Selection Step: Select Client Name from Yellow Dropdown
+2026-07-07 14:49:50 [INFO] automation: Successfully selected dropdown item: 'Client Master (CLN_MSTR_*.csv)'
+2026-07-07 14:49:51 [INFO] automation: Executing Date Mask Text Selection Step: Click and type into Date input mask control
+2026-07-07 14:49:58 [INFO] automation: Successfully structured transaction date field to: 23062026
+2026-07-07 14:49:59 [INFO] automation: Executing File Browse and File Dialog Target Step: Click Browse Button
+2026-07-07 14:49:59 [INFO] automation: Screen recording started for import batch 'Process_02_23Jun2026_14-49-59_Client Master (CLN_MSTR_.csv)': D:\CROSS_AUTOMATION\Records\2026-07-07\Process_02_23Jun2026_14-49-59_Client Master (CLN_MSTR_.csv)\recording_14-49-59.mp4
+2026-07-07 14:50:01 [INFO] automation: Browse clicked. Waiting for system file picker dialog layer window...
+2026-07-07 14:50:03 [INFO] automation: Navigating dynamically to base directory path: D:\REPORTS\REPORTS\1\38600
+2026-07-07 14:50:05 [INFO] automation: Actively opening target folder from JSON: '23Jun2026'
+2026-07-07 14:50:08 [INFO] automation: Dynamic match found for pattern 'CLN_MSTR_': 'CLN_MSTR_038600_INCREMENTAL_I_202606230000_999_P0.csv'
+2026-07-07 14:50:08 [INFO] automation: Selecting file control item inside 'Items View' layout container...
+2026-07-07 14:50:09 [INFO] automation: Confirming file selection via native dialogue 'Open' button action.
+2026-07-07 14:50:10 [INFO] automation: Local path targeting complete for item file selection workflow.
+2026-07-07 14:50:11 [INFO] automation: Executing Process Confirmation Target Step: Click Final Import Button
+2026-07-07 14:50:15 [INFO] automation: Successfully requested document structural engine processing via final file Import control.
+2026-07-07 14:50:16 [INFO] automation: Executing Table Loading Verification Step: Wait for Data Table Grid to Load
+2026-07-07 14:50:16 [INFO] automation: Waiting for data grid table initialization...
+2026-07-07 14:50:28 [INFO] automation: Data table successfully loaded and populated with imported values.
+2026-07-07 14:50:28 [INFO] automation: Executing Process Confirmation Target Step: Click OK Button to Confirm Import
+2026-07-07 14:50:28 [INFO] automation: Rooting search down from Global Desktop layer via JSON AutomationID: '4'
+2026-07-07 14:50:37 [WARNING] automation: Element context locked. Injecting global Enter strike fallback... (There are 2 elements that match the criteria {'auto_id': '4', 'control_type': 'Button', 'top_level_only': False, 'backend': 'uia'})
+2026-07-07 14:50:37 [INFO] automation: Successfully dismissed confirmation modal via global pipeline.
+2026-07-07 14:50:38 [INFO] automation: Screen recording stopped and saved for batch 'Process_02_23Jun2026_14-49-59_Client Master (CLN_MSTR_.csv)': D:\CROSS_AUTOMATION\Records\2026-07-07\Process_02_23Jun2026_14-49-59_Client Master (CLN_MSTR_.csv)\recording_14-49-59.mp4
+2026-07-07 14:50:39 [INFO] automation: Screenshot saved: D:\CROSS_AUTOMATION\pages\Output\2026-07-07\Process_02_23Jun2026_14-49-59_Client Master (CLN_MSTR_.csv)\screenshot_14-50-38.png
+2026-07-07 14:50:51 [INFO] automation: Batch report email sent to 'jatingori124@gmail.com'
+2026-07-07 14:50:51 [INFO] automation: Executing Inner Tab Close Step: Click Window Exit Close Button
+2026-07-07 14:50:53 [INFO] automation: Dispatching native hardware mouse click straight onto the tab Close button element...
+2026-07-07 14:50:58 [WARNING] automation: Element click missed ({'auto_id': 'Close', 'title': 'Close', 'control_type': 'Button', 'top_level_only': False, 'parent': <uia_element_info.UIAElementInfo - 'Import File', ThunderRT6FormDC, 4001104>, 'backend': 'uia'}). Sending internal container close shortcut (Ctrl + F4)...
+2026-07-07 14:51:00 [INFO] automation: Sub-window frame dismissed successfully via shortcut routing.
+2026-07-07 14:51:01 [INFO] automation: === Completed process: 'Process_02' ===
+2026-07-07 14:51:01 [INFO] automation: 'auto_close' is enabled. Initiating main application termination sequence...
+2026-07-07 14:51:01 [INFO] automation: Exit confirmation dialog triggered. Waiting for response layer...
+2026-07-07 14:51:11 [INFO] automation: Found 2 window(s) titled 'Cross'. Identifying the real exit-confirmation dialog...
+2026-07-07 14:51:11 [WARNING] automation: Failed to process clean auto-close sequence: None of the 2 'Cross' window(s) contained a 'Yes' button.
+Traceback (most recent call last):
+  File "D:\CROSS_AUTOMATION\login_automation.py", line 142, in run_automation
+    raise RuntimeError(
+        f"None of the {len(candidates)} 'Cross' window(s) contained a 'Yes' button."
+    )
+RuntimeError: None of the 2 'Cross' window(s) contained a 'Yes' button.
+2026-07-07 14:51:11 [INFO] automation: Sending backup global keyboard bypass to clear remaining prompts...

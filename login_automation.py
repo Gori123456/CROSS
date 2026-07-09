@@ -12,7 +12,7 @@ logger = setup_logger()
 # is treated as a "process" (a named list of administration steps), so the
 # JSON can define as many processes as needed (Proces_01, Proces_02, ...)
 # without any code changes.
-RESERVED_KEYS = {"app_path", "backend", "main_file_path", "auto_close", "common_steps"}
+RESERVED_KEYS = {"app_path", "backend", "main_file_path", "auto_close", "common_steps", "smtp_config"}
 
 
 def get_process_keys(config):
@@ -100,7 +100,7 @@ def run_automation(json_file_path, process_name=None):
     for proc_key in processes_to_run:
         logger.info(f"=== Starting process: '{proc_key}' ===")
         try:
-            handle_administration(main_window, config[proc_key], global_config=config)
+            handle_administration(main_window, config[proc_key], global_config=config, process_name=proc_key)
             logger.info(f"=== Completed process: '{proc_key}' ===")
         except Exception as e:
             logger.error(f"Process '{proc_key}' failed: {e}", exc_info=True)
@@ -159,13 +159,15 @@ def run_automation(json_file_path, process_name=None):
 
 
 if __name__ == "__main__":
-    json_path = "action.json"
-    # Optional CLI argument: name of a single process to run, e.g.:
-    #   python login_automation.py Proces_01   -> runs only that process
-    #   python login_automation.py             -> runs every process in the JSON
-    requested_process = sys.argv[1] if len(sys.argv) > 1 else None
-    try:
-        run_automation(json_path, process_name=requested_process)
-    except Exception as exc:
-        logger.critical(f"Automation run failed: {exc}", exc_info=True)
-        raise
+    json_path = "Action.json" # or your dynamic path[cite: 1]
+    requested_process = "Process_01" # Default fallback
+    
+    # Check if '--process' was passed, and pick the item immediately following it
+    if "--process" in sys.argv:
+        idx = sys.argv.index("--process")
+        requested_process = sys.argv[idx + 1]
+    elif len(sys.argv) > 1:
+        # Fallback if a plain argument was passed instead
+        requested_process = sys.argv[1]
+        
+    run_automation(json_path, process_name=requested_process)

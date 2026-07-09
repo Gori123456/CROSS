@@ -1,0 +1,10 @@
+2026-07-09 10:49:02 [INFO] automation: Logger initialized. Log file for this execution: D:\CROSS_AUTOMATION\logs\2026-07-09\execution_10-49-02.log
+2026-07-09 10:49:02 [ERROR] automation: Process '--process' not found in 'action.json'. Available processes: ['Process_01', 'Process_02']
+2026-07-09 10:49:02 [CRITICAL] automation: Automation run failed: Unknown process '--process'. Available processes: ['Process_01', 'Process_02']
+Traceback (most recent call last):
+  File "D:\CROSS_AUTOMATION\login_automation.py", line 168, in <module>
+    run_automation(json_path, process_name=requested_process)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CROSS_AUTOMATION\login_automation.py", line 52, in run_automation
+    raise ValueError(f"Unknown process '{process_name}'. Available processes: {available_processes}")
+ValueError: Unknown process '--process'. Available processes: ['Process_01', 'Process_02']

@@ -1,0 +1,7 @@
+2026-07-09 11:11:01 [INFO] automation: Logger initialized. Log file for this execution: D:\CROSS_AUTOMATION\logs\2026-07-09\execution_11-11-01.log
+2026-07-09 11:11:01 [INFO] automation: Running single process only: 'Process_01'
+2026-07-09 11:11:01 [INFO] automation: Launching application: D:\Cross\Cross.exe
+2026-07-09 11:11:10 [INFO] automation: Login window detected successfully.
+2026-07-09 11:11:10 [INFO] automation: Executing Login Step 1: Enter Username
+2026-07-09 11:11:29 [INFO] automation: Executing Login Step 2: Enter Password
+2026-07-09 11:11:49 [INFO] automation: Executing Login Step 3: Click OK Button

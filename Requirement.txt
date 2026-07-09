@@ -47,3 +47,24 @@ ProcessId	27520
 ProviderDescription	[pid:26164,providerId:0x1F0A58 Main:Nested [pid:27520,providerId:0x1F0A58 Annotation(parent link):Microsoft: Annotation Proxy (unmanaged:uiautomationcore.dll); Main:Microsoft: MSAA Proxy (unmanaged:uiautomationcore.dll)]; Hwnd(parent link):Microsoft: HWND Proxy (unmanaged:UIAutomationCore.dll)]
 RuntimeId	[2A,1F0A58]
 VisualEffects	0
+
+
+Records/
+  2026-07-07/              ← execution day
+    22Jun2026/
+      recording_11-05-02.mp4
+    23Jun2026/
+      recording_11-08-47.mp4
+
+
+
+      ClassName	MSHFlexGridWndClass
+
+
+:: CROSS FILE PATH ::
+ISIN (ISIN_MSTR_DPID_*.csv)
+Holding (SOH_EXP_DPID_*.csv)
+Transaction (COD_EXP_DPID_.csv)
+ISIN RATE (ISIN_RATE_000001_03_F_YYYYMMDD)
+
+\\\\acerx\\E\\TEST

@@ -8,19 +8,30 @@ On disk this produces:
 
     Records/
       2026-07-07/
-        22Jun2026/
-          recording_11-05-02.mp4      <- video for the "22Jun2026" import batch
-        23Jun2026/
-          recording_11-08-47.mp4      <- video for the "23Jun2026" import batch
+        Process_01_22Jun2026_14-32-05_Client Master (CLN_MSTR_.csv)/
+          recording_14-32-05.mp4
+        Process_01_23Jun2026_14-36-40_Client Master (CLN_MSTR_.csv)/
+          recording_14-36-40.mp4
+        Process_02_22Jun2026_14-41-10_Client Master (CLN_MSTR_.csv)/
+          recording_14-41-10.mp4
       2026-07-08/
         ...
 
 The top-level folder ("2026-07-07") is the date the automation actually
 ran (execution day), same as the logs/ folder. Inside that, each import
-batch gets its own sub-folder named after the JSON's "target_folder"
-value (e.g. "22Jun2026", "23Jun2026"), so if the JSON lists N files to
-import, you automatically get N separate videos under that day's
-Records folder - no manual wiring needed per run.
+batch gets its own sub-folder identifying exactly which run produced it:
+
+    <process_name>_<json_date>_<execution_time>_<client_value>
+
+  - process_name:   the JSON process block that was running (e.g. "Process_01")
+  - json_date:      the date being imported, taken from the JSON's
+                     "target_folder" value (e.g. "22Jun2026")
+  - execution_time: HH-MM-SS clock time the batch actually started recording
+  - client_value:   the dropdown value selected for that batch (e.g.
+                     "Client Master (CLN_MSTR_.csv)")
+
+so every single import batch across every process/run gets its own
+uniquely named, unambiguous folder - no overwrites, no manual wiring.
 
 Recording happens on a background daemon thread so it never blocks the
 pywinauto automation steps running on the main thread.
@@ -41,6 +52,38 @@ logger = setup_logger()
 
 # Main "Records" folder, created alongside logs/ at the project root
 BASE_RECORDS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Records")
+
+# Characters that Windows does not allow in a folder/file name.
+_INVALID_WIN_CHARS = '<>:"/\\|?*'
+
+
+def _sanitize_folder_name(name: str) -> str:
+    """
+    Strips characters that are illegal in Windows folder names (e.g. the
+    "*" in "CLN_MSTR_*.csv") and trims stray whitespace/dots, so values
+    pulled straight out of the JSON (process name, client dropdown value,
+    etc.) can be safely used as part of a folder name.
+    """
+    cleaned = "".join(ch for ch in name if ch not in _INVALID_WIN_CHARS)
+    cleaned = cleaned.strip().rstrip(".")
+    return cleaned or "unnamed"
+
+
+def build_batch_folder_name(process_name: str, json_date: str, client_value: str, exec_time: str = None) -> str:
+    """
+    Builds the composite, uniquely-identifying folder name for one import
+    batch's recording:
+
+        <process_name>_<json_date>_<execution_time>_<client_value>
+
+    e.g. "Process_01_22Jun2026_14-32-05_Client Master (CLN_MSTR_.csv)"
+
+    `exec_time` defaults to "now" (HH-MM-SS) if not supplied.
+    """
+    exec_time = exec_time or datetime.now().strftime("%H-%M-%S")
+    parts = [process_name or "Process", json_date or "unspecified_date", exec_time, client_value or "unspecified_client"]
+    raw_name = "_".join(parts)
+    return _sanitize_folder_name(raw_name)
 
 
 class ScreenRecorder:
@@ -70,9 +113,17 @@ class ScreenRecorder:
         Starts recording into:
             Records/<execution_day YYYY-MM-DD>/<batch_folder_name>/recording_<HH-MM-SS>.mp4
 
+        `batch_folder_name` is expected to already be the full composite
+        name for this batch (e.g. built via build_batch_folder_name), but
+        it is sanitized here as well so any illegal Windows path
+        characters (like the "*" in a CSV glob pattern) never break
+        folder creation.
+
         If a recording is already running, it is stopped/saved first so
         recordings never bleed into each other across batches.
         """
+        batch_folder_name = _sanitize_folder_name(batch_folder_name)
+
         if self.is_active():
             logger.info(
                 f"A recording for batch '{self._active_batch}' is still active; "

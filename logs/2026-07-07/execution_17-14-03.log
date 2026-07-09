@@ -1,0 +1,30 @@
+2026-07-07 17:14:03 [INFO] automation: Logger initialized. Log file for this execution: D:\CROSS_AUTOMATION\logs\2026-07-07\execution_17-14-03.log
+2026-07-07 17:14:03 [INFO] automation: No process specified on the command line - running ALL processes in order: ['CDSL_file_path', 'Process_01', 'Process_02']
+2026-07-07 17:14:03 [INFO] automation: Launching application: D:\Cross\Cross.exe
+2026-07-07 17:14:13 [INFO] automation: Login window detected successfully.
+2026-07-07 17:14:13 [INFO] automation: Executing Login Step 1: Enter Username
+2026-07-07 17:14:20 [INFO] automation: Executing Login Step 2: Enter Password
+2026-07-07 17:14:28 [INFO] automation: Executing Login Step 3: Click OK Button
+2026-07-07 17:14:30 [INFO] automation: Login sequence completed. Waiting for main application interface...
+2026-07-07 17:14:34 [INFO] automation: === Starting process: 'CDSL_file_path' ===
+2026-07-07 17:14:34 [ERROR] automation: Process 'CDSL_file_path' failed: 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "D:\CROSS_AUTOMATION\login_automation.py", line 103, in run_automation
+    handle_administration(main_window, config[proc_key], global_config=config, process_name=proc_key)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CROSS_AUTOMATION\pages\administration_page.py", line 66, in handle_administration
+    menu_steps = [s for s in steps if s.get('control_type') == "MenuItem" and s.get('action') == "click"]
+                                      ^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-07-07 17:14:34 [CRITICAL] automation: Automation run failed: 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "D:\CROSS_AUTOMATION\login_automation.py", line 168, in <module>
+    run_automation(json_path, process_name=requested_process)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CROSS_AUTOMATION\login_automation.py", line 103, in run_automation
+    handle_administration(main_window, config[proc_key], global_config=config, process_name=proc_key)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CROSS_AUTOMATION\pages\administration_page.py", line 66, in handle_administration
+    menu_steps = [s for s in steps if s.get('control_type') == "MenuItem" and s.get('action') == "click"]
+                                      ^^^^^
+AttributeError: 'str' object has no attribute 'get'

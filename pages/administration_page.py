@@ -1,12 +1,17 @@
 import re
 import time
 import os
+from datetime import datetime
 from pywinauto import Desktop
 from pywinauto.keyboard import send_keys
 from logger_config import setup_logger
-from screen_recorder import ScreenRecorder
+from screen_recorder import ScreenRecorder, build_batch_folder_name
+from screenshot_util import capture_screenshot
+from mail_sender import send_batch_report_email
 
 logger = setup_logger()
+
+BASE_OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Output")
 
 
 def _derive_menu_name(step):
@@ -19,11 +24,28 @@ def _derive_menu_name(step):
     return cleaned.strip()
 
 
-def handle_administration(main_window, steps, global_config=None):
+def handle_administration(main_window, process_config, global_config=None, process_name="Process"):
     """
     Reads your action JSON workflow. Stably executes menu selections,
     tab switching, text entries, and automated file browse selection chains.
     """
+    if isinstance(process_config, dict):
+        steps = process_config.get("steps", [])
+        mail_config = process_config.get("mail")
+    else:
+        steps = process_config
+        mail_config = None
+
+    last_client_value = None
+    current_batch_name = None
+    current_json_date = None
+    current_client_value = None
+    current_exec_time = None
+
+    # This tracking flag ensures that if a file is not found during browse,
+    # all steps belonging to that import batch (import, wait, ok) are skipped.
+    skip_until_next_batch = False
+
     # 1. Identify and extract core top-level menu bar clicks first
     menu_steps = [s for s in steps if s.get('control_type') == "MenuItem" and s.get('action') == "click"]
     other_steps = [s for s in steps if s.get('control_type') != "MenuItem" or s.get('action') != "click"]
@@ -55,14 +77,20 @@ def handle_administration(main_window, steps, global_config=None):
         time.sleep(1.5)
 
     # 2. Process all inner window dialog tasks sequentially
-    # One recorder is reused across steps: start() automatically finalizes
-    # any previous batch's video before starting the next one, so each
-    # "click_browse" -> ... -> "click_ok" import batch gets its own file.
     recorder = ScreenRecorder()
 
     for index, step in enumerate(other_steps):
         action = step.get('action')
         desc = step.get('description', '')
+
+        # If a previous file failed, reset the skip trigger whenever a new configuration block starts
+        if skip_until_next_batch:
+            if action in ["select_dropdown", "switch_tab", "click_close"]:
+                logger.info(f"Resetting error bypass flag. Found next setup action configuration entry: {action}")
+                skip_until_next_batch = False
+            else:
+                logger.info(f"Skipping dependency step step due to previous File-Not-Found state: {desc}")
+                continue
 
         # --- Handle Tab Switching ---
         if action == "switch_tab":
@@ -80,7 +108,7 @@ def handle_administration(main_window, steps, global_config=None):
                 logger.error(f"Failed to dynamically process tab change: {e}", exc_info=True)
                 raise RuntimeError(f"Failed to dynamically process tab change: {e}")
 
-        # --- Handle Dropdown Selections (Bypassing Enter Confirmations) ---
+        # --- Handle Dropdown Selections ---
         elif action == "select_dropdown":
             logger.info(f"Executing Dropdown Selection Step: {desc}")
             import_window = main_window.child_window(title="Import File", control_type="Window", top_level_only=False)
@@ -91,6 +119,8 @@ def handle_administration(main_window, steps, global_config=None):
                 time.sleep(0.3)
                 active_combo.select(step['value'])
                 logger.info(f"Successfully selected dropdown item: '{step['value']}'")
+                if str(step.get('automation_id')) == "19":
+                    last_client_value = step['value']
                 time.sleep(0.5)
             except Exception as e:
                 logger.warning(f"Direct selection bypassed: {e}. Executing drop-down list traversal...")
@@ -118,6 +148,9 @@ def handle_administration(main_window, steps, global_config=None):
                     if not matched:
                         active_combo.type_keys("^a{BACKSPACE}" + target_value, with_spaces=True)
                         logger.info("Re-routed selection to direct entry string fallback.")
+
+                    if str(step.get('automation_id')) == "19":
+                        last_client_value = target_value
 
                     time.sleep(0.8)
                 except Exception as critical_err:
@@ -154,12 +187,20 @@ def handle_administration(main_window, steps, global_config=None):
         elif action == "click_browse":
             logger.info(f"Executing File Browse and File Dialog Target Step: {desc}")
 
-            # Start a fresh recording for this import batch, named after
-            # the JSON's target_folder (e.g. "22Jun2026", "23Jun2026"),
-            # so every file being imported gets its own saved video under
-            # Records/<target_folder>/.
-            batch_name = step.get("target_folder", "unspecified_date")
+            json_date = step.get("target_folder", "unspecified_date")
+            exec_time_str = datetime.now().strftime("%H-%M-%S")
+            batch_name = build_batch_folder_name(
+                process_name=process_name,
+                json_date=json_date,
+                client_value=last_client_value or "unspecified_client",
+                exec_time=exec_time_str,
+            )
             recorder.start(batch_name)
+
+            current_batch_name = batch_name
+            current_json_date = json_date
+            current_client_value = last_client_value or "unspecified_client"
+            current_exec_time = exec_time_str
 
             try:
                 import_window = main_window.child_window(title="Import File", control_type="Window", top_level_only=False)
@@ -195,26 +236,69 @@ def handle_administration(main_window, steps, global_config=None):
 
                 final_target_directory = os.path.join(base_directory, target_subfolder)
                 target_file_name = ""
+                
                 if os.path.exists(final_target_directory):
                     for file_name in os.listdir(final_target_directory):
                         if file_name.lower().startswith(target_pattern.lower()) and file_name.lower().endswith(".csv"):
                             target_file_name = file_name
                             break
 
-                if target_file_name:
-                    logger.info(f"Dynamic match found for pattern '{target_pattern}': '{target_file_name}'")
-                    logger.info("Selecting file control item inside 'Items View' layout container...")
+                # --- WORST FLOW: FILE OR FOLDER NOT FOUND ---
+                if not target_file_name:
+                    logger.error(f"CRITICAL ERROR: No file matching prefix filter '{target_pattern}' found in folder '{target_subfolder}'!")
+                    
+                    if recorder.is_active():
+                        recorder.stop()
 
-                    file_item = list_view.child_window(title=target_file_name, control_type="ListItem")
-                    file_item.click_input()
-                    time.sleep(0.5)
+                    day_folder = datetime.now().strftime("%Y-%m-%d")
+                    screenshot_folder = os.path.join(BASE_OUTPUT_DIR, day_folder, current_batch_name)
+                    os.makedirs(screenshot_folder, exist_ok=True)
+                    screenshot_path = os.path.join(screenshot_folder, f"CRITICAL_FILE_NOT_FOUND_{datetime.now().strftime('%H-%M-%S')}.png")
+                    capture_screenshot(screenshot_path)
+                    logger.info(f"Error screenshot captured at: {screenshot_path}")
 
-                    logger.info("Confirming file selection via native dialogue 'Open' button action.")
-                    dialog.child_window(auto_id="1", title="Open", control_type="Button").click()
-                    logger.info("Local path targeting complete for item file selection workflow.")
-                else:
-                    logger.warning(f"No file matching prefix filter '{target_pattern}' discovered in folder '{target_subfolder}'.")
+                    try:
+                        dialog.close()
+                        time.sleep(0.5)
+                    except Exception:
+                        pass
 
+                    table_rows = [
+                        ("Process Status", "FAILED - FILE NOT FOUND (SKIPPED)"),
+                        ("Process Name", process_name),
+                        ("Expected Folder Location", target_subfolder),
+                        ("Missing File Pattern Filter", target_pattern),
+                        ("Client Metadata Context", current_client_value),
+                        ("System Execution Time Stamp", current_exec_time),
+                    ]
+                    
+                    try:
+                        send_batch_report_email(
+                            smtp_config=(global_config or {}).get("smtp_config"),
+                            mail_config=mail_config,
+                            table_rows=table_rows,
+                            screenshot_path=screenshot_path,
+                            default_subject=f"CRITICAL ERROR: Import Batch File Not Found - Skipping {process_name}",
+                        )
+                        logger.info("Notification alert email dispatched regarding missing source file.")
+                    except Exception as email_err:
+                        logger.error(f"Failed to transmit error alert email: {email_err}")
+
+                    # Activate the tracking flag to skip the immediate click_import/click_ok step sequence
+                    skip_until_next_batch = True
+                    continue
+
+                # --- HAPPY FLOW CONTINUES ---
+                logger.info(f"Dynamic match found for pattern '{target_pattern}': '{target_file_name}'")
+                logger.info("Selecting file control item inside 'Items View' layout container...")
+
+                file_item = list_view.child_window(title=target_file_name, control_type="ListItem")
+                file_item.click_input()
+                time.sleep(0.5)
+
+                logger.info("Confirming file selection via native dialogue 'Open' button action.")
+                dialog.child_window(auto_id="1", title="Open", control_type="Button").click()
+                logger.info("Local path targeting complete for item file selection workflow.")
                 time.sleep(1.0)
 
             except Exception as e:
@@ -286,22 +370,46 @@ def handle_administration(main_window, steps, global_config=None):
                 time.sleep(1.0)
 
             finally:
-                # This click_ok marks the end of the current import batch
-                # (browse -> import -> wait_for_table -> click_ok), so save
-                # off the recording for it now, whatever the outcome was.
                 if recorder.is_active():
                     recorder.stop()
+
+                if current_batch_name:
+                    try:
+                        day_folder = datetime.now().strftime("%Y-%m-%d")
+                        screenshot_folder = os.path.join(BASE_OUTPUT_DIR, day_folder, current_batch_name)
+                        os.makedirs(screenshot_folder, exist_ok=True)
+                        screenshot_path = os.path.join(
+                            screenshot_folder,
+                            f"screenshot_{datetime.now().strftime('%H-%M-%S')}.png"
+                        )
+                        capture_screenshot(screenshot_path)
+
+                        table_rows = [
+                            ("Process", process_name),
+                            ("Date", current_json_date),
+                            ("Client Value", current_client_value),
+                            ("Execution Time", current_exec_time),
+                        ]
+                        send_batch_report_email(
+                            smtp_config=(global_config or {}).get("smtp_config"),
+                            mail_config=mail_config,
+                            table_rows=table_rows,
+                            screenshot_path=screenshot_path,
+                            default_subject=f"Import Batch Report - {process_name}",
+                        )
+                    except Exception as e:
+                        logger.error(f"Failed to capture screenshot / send batch report email: {e}", exc_info=True)
+                else:
+                    logger.warning("No active batch info tracked at click_ok; skipping screenshot/email for this step.")
 
         # --- Handle Container Window Direct Close Action ---
         elif action == "click_close":
             logger.info(f"Executing Inner Tab Close Step: {desc}")
             try:
-                # Isolate the explicit sub-window frame container parent wrapper
                 import_window = main_window.child_window(title="Import File", control_type="Window", top_level_only=False)
                 import_window.set_focus()
                 time.sleep(0.3)
 
-                # Target the dedicated close control button embedded right inside the form layout structure
                 close_btn = import_window.child_window(
                     auto_id=str(step.get("automation_id", "17")),
                     title=step.get("name", "Close"),
@@ -314,7 +422,6 @@ def handle_administration(main_window, steps, global_config=None):
                 time.sleep(1.5)
 
             except Exception as e:
-                # Safety Keyboard Fallback to escape the current tab frame if clicked elements are non-responsive
                 try:
                     logger.warning(f"Element click missed ({e}). Sending internal container close shortcut (Ctrl + F4)...")
                     import_window.type_keys("^{F4}", with_spaces=False)
@@ -323,9 +430,6 @@ def handle_administration(main_window, steps, global_config=None):
                 except Exception as inner_e:
                     logger.error(f"Fallback close shortcut also failed: {inner_e}", exc_info=True)
 
-    # Safety net: if the steps ended without a trailing "click_ok" for the
-    # last batch (e.g. JSON misconfiguration or an early failure), make
-    # sure any still-running recording gets finalized and saved anyway.
     if recorder.is_active():
         logger.warning("Steps finished with an active recording still running; finalizing it now.")
         recorder.stop()

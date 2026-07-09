@@ -1,0 +1,3 @@
+2026-07-07 17:17:15 [INFO] automation: Logger initialized. Log file for this execution: D:\CROSS_AUTOMATION\logs\2026-07-07\execution_17-17-15.log
+2026-07-07 17:17:15 [INFO] automation: No process specified on the command line - running ALL processes in order: ['CDSL_file_path', 'Process_01', 'Process_02']
+2026-07-07 17:17:15 [INFO] automation: Launching application: D:\Cross\Cross.exe
