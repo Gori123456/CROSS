@@ -1,0 +1,21 @@
+2026-08-03 12:21:00 [INFO] automation: 📂 Internal Log session initialized at: D:\_AUTOMATION_\activity\Internal_log\2026-08-03\log_execution_12-21-00.log
+2026-08-03 12:21:00 [INFO] automation: ==================================================
+2026-08-03 12:21:00 [INFO] automation: === UNIVERSAL AUTOMATION ENGINE INITIALIZING ===
+2026-08-03 12:21:00 [INFO] automation: 📄 Target Configuration File : D:\_AUTOMATION_\activity\activity.json
+2026-08-03 12:21:00 [INFO] automation: 🎯 Target Process Requested   : Process_01
+2026-08-03 12:21:00 [INFO] automation: ==================================================
+2026-08-03 12:21:00 [WARNING] automation: ⚠️ Requested process 'Process_01' not explicitly matched. Available keys in JSON: ['app_config', 'execution_pipeline']
+2026-08-03 12:21:00 [INFO] automation: 📈 [ROUTER] Signature Matched: TRADEPLUS AUTOMATION PIPELINE
+2026-08-03 12:21:00 [INFO] automation: Checking for active instances of 'TradePlusX.exe'...
+2026-08-03 12:21:03 [INFO] automation: Screen recording started for tracking block 'TradePlus Execution_12-21-03': D:\_AUTOMATION_\activity\Records\2026-08-03\TradePlus Execution_12-21-03\recording_12-21-03.mp4
+2026-08-03 12:21:03 [INFO] automation: Launching target binary: D:\TradePlus\TradePlusX.exe
+2026-08-03 12:21:09 [INFO] automation: Performing login for username: 'JATIN'
+2026-08-03 12:21:24 [INFO] automation: Discovered 4 sub-pipeline step(s) across 1 parent menu block(s).
+2026-08-03 12:21:24 [INFO] automation: --- Processing step: control_center ---
+2026-08-03 12:25:46 [INFO] automation: --- Processing step: demat_processes ---
+2026-08-03 12:26:43 [INFO] automation: --- Processing step: pledge_management ---
+2026-08-03 12:27:16 [INFO] automation: --- Processing step: demat_processes ---
+2026-08-03 12:28:14 [INFO] automation: TradePlus pipeline completed successfully.
+2026-08-03 12:28:14 [INFO] automation: 'auto_close' is enabled. Attempting to close TradePlusX...
+2026-08-03 12:28:16 [INFO] automation: Finalizing TradePlus execution recorder...
+2026-08-03 12:28:16 [INFO] automation: Screen recording stopped and finalized successfully: D:\_AUTOMATION_\activity\Records\2026-08-03\TradePlus Execution_12-21-03\recording_12-21-03.mp4

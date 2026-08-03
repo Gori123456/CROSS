@@ -1,70 +1,38 @@
-For activate the python virtual environment.
+license_audit.json
 
--> d:\CROSS_AUTOMATION\venv\Scripts\activate.bat
+def record_license_audit_log(cdsl_id, nsdl_id, http_status, raw_response, verification_result, days_remaining=None):
+    """
+    Saves an immutable history of every license check request including days_remaining into schedule_log/license_audit.json
+    """
+    try:
+        os.makedirs(SCHEDULER_LOGS_DIR, exist_ok=True)
+        audit_file_path = os.path.join(SCHEDULER_LOGS_DIR, "license_audit.json")
 
+        now = datetime.now()
+        audit_entry = {
+            "timestamp": now.strftime("%Y-%m-%d %H:%M:%S"),
+            "cdsl_dp_id": cdsl_id,
+            "nsdl_dp_id": nsdl_id,
+            "http_status": http_status,
+            "days_remaining": days_remaining,
+            "verification_result": verification_result,
+            "api_response": raw_response
+        }
 
-For OK Click :
+        records = []
+        if os.path.exists(audit_file_path):
+            try:
+                with open(audit_file_path, "r", encoding="utf-8") as f:
+                    records = json.load(f)
+                    if not isinstance(records, list):
+                        records = []
+            except Exception:
+                records = []
 
-AcceleratorKey	Property does not exist
-AccessKey	Alt+o
-AnnotationPattern.AnnotationTypeId	Property does not exist
-AriaProperties	Property does not exist
-AriaRole	Property does not exist
-AutomationId	4
-BoundingRectangle	[l=1011,t=440,r=1078,b=467]
-ClassName	ThunderRT6CommandButton
-ControlType	Button(50000)
-Culture	0
-FillType	0
-FrameworkId	Win32
-HasKeyboardFocus	False
-HeadingLevel	HeadingLevel_None (80050)
-HelpText	Property does not exist
-IsContentElement	True
-IsControlElement	True
-IsDataValidForForm	False
-IsDialog	False
-IsEnabled	True
-IsKeyboardFocusable	True
-IsOffscreen	False
-IsPassword	False
-IsPeripheral	False
-IsRequiredForForm	False
-LegacyIAccessiblePattern.ChildId	0
-LegacyIAccessiblePattern.DefaultAction	Press
-LegacyIAccessiblePattern.KeyboardShortcut	Alt+o
-LegacyIAccessiblePattern.Name	Ok
-LegacyIAccessiblePattern.Role	ROLE_SYSTEM_PUSHBUTTON(43)
-LegacyIAccessiblePattern.State	1048832
-LiveSetting	0
-LocalizedControlType	button
-LogicalSize	[w=67,h=27]
-Name	Ok
-NativeWindowHandle	2034264
-OptimizeForVisualContent	False
-Orientation	None(0)
-ProcessId	27520
-ProviderDescription	[pid:26164,providerId:0x1F0A58 Main:Nested [pid:27520,providerId:0x1F0A58 Annotation(parent link):Microsoft: Annotation Proxy (unmanaged:uiautomationcore.dll); Main:Microsoft: MSAA Proxy (unmanaged:uiautomationcore.dll)]; Hwnd(parent link):Microsoft: HWND Proxy (unmanaged:UIAutomationCore.dll)]
-RuntimeId	[2A,1F0A58]
-VisualEffects	0
+        records.append(audit_entry)
 
+        with open(audit_file_path, "w", encoding="utf-8") as f:
+            json.dump(records, f, indent=2)
 
-Records/
-  2026-07-07/              ← execution day
-    22Jun2026/
-      recording_11-05-02.mp4
-    23Jun2026/
-      recording_11-08-47.mp4
-
-
-
-      ClassName	MSHFlexGridWndClass
-
-
-:: CROSS FILE PATH ::
-ISIN (ISIN_MSTR_DPID_*.csv)
-Holding (SOH_EXP_DPID_*.csv)
-Transaction (COD_EXP_DPID_.csv)
-ISIN RATE (ISIN_RATE_000001_03_F_YYYYMMDD)
-
-\\\\acerx\\E\\TEST
+    except Exception as err:
+        log_message(f"⚠️ Failed to write license audit log: {err}", "ERROR")

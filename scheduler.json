@@ -1,0 +1,22 @@
+{
+  "SCHEDULED_TASKS": [
+     {
+      "Process_name": "Process_01",
+      "enabled": true,
+      "DESCRIPTION": "Direct report download pipeline execution using CDSL_DOWNLOAD patterns",
+      "EXECUTION_TIME": "12:21",
+      "REPORTING_EMAIL": "jatingori72@gmail.com",
+      "RETRY_COUNT":"4",
+      "RETRY_TIME":"4"
+    },
+    {
+      "Process_name": "Process_02",
+      "enabled": false,
+      "DESCRIPTION": "Sequential Setup and secondary download execution using SETUP_DOWNLOAD patterns",
+      "EXECUTION_TIME": "00:00",
+      "REPORTING_EMAIL": "jatingori124@gmail.com",
+      "RETRY_COUNT":"4",
+      "RETRY_TIME":"4"
+    }
+  ]
+}

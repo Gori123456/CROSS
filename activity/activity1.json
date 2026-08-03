@@ -1,0 +1,77 @@
+{
+  "global_app_settings": {
+    "app_path": "C:\\CDSLSecureapp\\CDSLSecureapp\\CDSLSecureapp.exe",
+    "dp_rta_id": "28700",
+    "user_id": "HITESH",
+    "app_password_enc": "SkpqakBAMDc=",
+    "web_password_enc": "SkpqakBAMDc=",
+    "main_path": "D:\\EXE\\activity\\Folder",
+    "file_explorer_visibility": true
+  },
+  "process_01": 
+  {
+    "cdsl_download": true,
+    "file_explorer_visibility": true,
+    "main_path": "\\\\192.168.100.110\\cdas\\Reports\\1\\28700",
+    "download_task": [
+      {
+        "module_id": "",
+        "report_id": "",
+        "business_date_from": "t-1",
+        "business_date_to": "t-1",
+        "target_file_pattern": [
+          [
+            "CLN_MSTR_028700_INCREMENTAL_I_",
+            "0000_999_P0.csv"
+          ],
+          [
+            "SOH_EXP_028700_789_D_",
+            "0000_999_C_0_0_P0.csv"
+          ],
+          [
+            "COD_EXP_28700_001_F",
+            "0000_999_P0.csv"
+          ]
+        ]
+      }
+    ]
+  },
+  "process_02": {
+    "cdsl_setup": true,
+    "cdsl_download": true,
+    "file_explorer_visibility": true,
+    "main_path": "\\\\192.168.100.110\\cdas\\Reports\\ISINRATES",
+    "setup_tasks": [
+      {
+        "module_id": "11",
+        "report_id": "DPK8",
+        "business_date_from": "t",
+        "business_date_to": "t",
+        "report_type": "Full"
+      }
+    ],
+    "download_task": [
+      {
+        "module_id": "70",
+        "report_id": "ISIN",
+        "business_date_from": "t-4",
+        "business_date_to": "t-4",
+        "target_file_pattern": [
+          [
+            "ISIN_RATE_AIF_1_",
+            "_001.csv.ZIP"
+          ]
+        ]
+      }
+    ]
+  },
+  "email_settings": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "use_tls": true,
+    "username": "jatingori72@gmail.com",
+    "password_enc": "eXR3ZHhlcGpobGRtdWR0ZQ==",
+    "from_email": "jatingori72@gmail.com",
+    "reporting_email": "jatingori124@gmail.com"
+  }
+}

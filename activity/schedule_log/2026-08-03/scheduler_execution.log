@@ -1,0 +1,253 @@
+[2026-08-03 12:09:46] [INFO] 🤖 Universal Manager Daemon initializing...
+[2026-08-03 12:09:46] [INFO] 📄 Active Scheduler Config : D:\_AUTOMATION_\scheduler.json
+[2026-08-03 12:09:46] [INFO] 📄 Target Activity Config  : D:\_AUTOMATION_\activity\activity.json
+[2026-08-03 12:09:46] [INFO] 📅 Registered 'Process_01' to run daily at 12:11
+[2026-08-03 12:09:46] [INFO] ⏳ Monitoring active schedule... (Expecting 1 task(s) to complete before exit)
+[2026-08-03 12:11:00] [WARNING] ⚠️ [LICENSE CHECK] No CDSLDPID or NSDLDPID found in activity.json. Bypassing check.
+[2026-08-03 12:11:00] [INFO] 🏃 [Attempt 1/4] Starting execution for process: Process_01...
+[2026-08-03 12:11:00] [INFO] 📹 Screen recording pipeline running -> D:\_AUTOMATION_\activity\recordings\03-Aug-2026\Execution_Process_01_12-11-00.mp4
+[2026-08-03 12:11:01] [INFO] ✓ Screen recording context released cleanly.
+[2026-08-03 12:11:01] [INFO] Script stdout:
+2026-08-03 12:11:00 [INFO] automation: 📂 Internal Log session initialized at: D:\_AUTOMATION_\activity\Internal_log\2026-08-03\log_execution_12-11-00.log
+2026-08-03 12:11:00 [INFO] automation: ==================================================
+2026-08-03 12:11:00 [INFO] automation: === UNIVERSAL AUTOMATION ENGINE INITIALIZING ===
+2026-08-03 12:11:00 [INFO] automation: 📄 Target Configuration File : D:\_AUTOMATION_\activity\activity.json
+2026-08-03 12:11:00 [INFO] automation: 🎯 Target Process Requested   : Process_01
+2026-08-03 12:11:00 [INFO] automation: ==================================================
+2026-08-03 12:11:00 [WARNING] automation: ⚠️ Requested process 'Process_01' not explicitly matched. Available keys in JSON: ['app_config', 'execution_pipeline']
+2026-08-03 12:11:00 [INFO] automation: 📈 [ROUTER] Signature Matched: TRADEPLUS AUTOMATION PIPELINE
+[2026-08-03 12:11:01] [WARNING] ⚠️ Attempt 1 failed for Process_01.
+Details: Exit code: 1
+STDOUT:
+2026-08-03 12:11:00 [INFO] automation: 📂 Internal Log session initialized at: D:\_AUTOMATION_\activity\Internal_log\2026-08-03\log_execution_12-11-00.log
+2026-08-03 12:11:00 [INFO] automation: ==================================================
+2026-08-03 12:11:00 [INFO] automation: === UNIVERSAL AUTOMATION ENGINE INITIALIZING ===
+2026-08-03 12:11:00 [INFO] automation: 📄 Target Configuration File : D:\_AUTOMATION_\activity\activity.json
+2026-08-03 12:11:00 [INFO] automation: 🎯 Target Process Requested   : Process_01
+2026-08-03 12:11:00 [INFO] automation: ==================================================
+2026-08-03 12:11:00 [WARNING] automation: ⚠️ Requested process 'Process_01' not explicitly matched. Available keys in JSON: ['app_config', 'execution_pipeline']
+2026-08-03 12:11:00 [INFO] automation: 📈 [ROUTER] Signature Matched: TRADEPLUS AUTOMATION PIPELINE
+
+STDERR:
+Traceback (most recent call last):
+  File "D:\_AUTOMATION_\activity\activity.py", line 399, in <module>
+    run_universal_automation()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\_AUTOMATION_\activity\activity.py", line 391, in run_universal_automation
+    run_tradeplus_pipeline(master_config)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\_AUTOMATION_\activity\activity.py", line 121, in run_tradeplus_pipeline
+    from screen_recorder import ScreenRecorder
+  File "D:\_AUTOMATION_\activity\screen_recorder.py", line 25, in <module>
+    import mss
+ModuleNotFoundError: No module named 'mss'
+
+[2026-08-03 12:11:01] [INFO] ⏳ Waiting 4 minute(s) before launching Retry #2...
+[2026-08-03 12:11:19] [INFO] 🏁 Task 'Process_01' finished. [1/1 completed]
+[2026-08-03 12:11:19] [WARNING] ⚠️ Manager daemon interrupted manually via user cancellation.
+[2026-08-03 12:11:19] [INFO] 👋 Manager execution finished. Terminating script.
+[2026-08-03 12:19:42] [INFO] 🤖 Universal Manager Daemon initializing...
+[2026-08-03 12:19:42] [INFO] 📄 Active Scheduler Config : D:\_AUTOMATION_\scheduler.json
+[2026-08-03 12:19:42] [INFO] 📄 Target Activity Config  : D:\_AUTOMATION_\activity\activity.json
+[2026-08-03 12:19:42] [INFO] 📅 Registered 'Process_01' to run daily at 12:21
+[2026-08-03 12:19:42] [INFO] ⏳ Monitoring active schedule... (Expecting 1 task(s) to complete before exit)
+[2026-08-03 12:21:00] [WARNING] ⚠️ [LICENSE CHECK] No CDSLDPID or NSDLDPID found in activity.json. Bypassing check.
+[2026-08-03 12:21:00] [INFO] 🏃 [Attempt 1/4] Starting execution for process: Process_01...
+[2026-08-03 12:21:00] [INFO] 📹 Screen recording pipeline running -> D:\_AUTOMATION_\activity\recordings\03-Aug-2026\Execution_Process_01_12-21-00.mp4
+[2026-08-03 12:28:16] [INFO] ✓ Screen recording context released cleanly.
+[2026-08-03 12:28:16] [INFO] Script stdout:
+2026-08-03 12:21:00 [INFO] automation: 📂 Internal Log session initialized at: D:\_AUTOMATION_\activity\Internal_log\2026-08-03\log_execution_12-21-00.log
+2026-08-03 12:21:00 [INFO] automation: ==================================================
+2026-08-03 12:21:00 [INFO] automation: === UNIVERSAL AUTOMATION ENGINE INITIALIZING ===
+2026-08-03 12:21:00 [INFO] automation: 📄 Target Configuration File : D:\_AUTOMATION_\activity\activity.json
+2026-08-03 12:21:00 [INFO] automation: 🎯 Target Process Requested   : Process_01
+2026-08-03 12:21:00 [INFO] automation: ==================================================
+2026-08-03 12:21:00 [WARNING] automation: ⚠️ Requested process 'Process_01' not explicitly matched. Available keys in JSON: ['app_config', 'execution_pipeline']
+2026-08-03 12:21:00 [INFO] automation: 📈 [ROUTER] Signature Matched: TRADEPLUS AUTOMATION PIPELINE
+2026-08-03 12:21:00 [INFO] automation: Checking for active instances of 'TradePlusX.exe'...
+[03/Aug/2026 12:21:00] INFO - Checking for active instances of 'TradePlusX.exe'...
+2026-08-03 12:21:03 [INFO] automation: Screen recording started for tracking block 'TradePlus Execution_12-21-03': D:\_AUTOMATION_\activity\Records\2026-08-03\TradePlus Execution_12-21-03\recording_12-21-03.mp4
+[03/Aug/2026 12:21:03] INFO - Screen recording started for tracking block 'TradePlus Execution_12-21-03': D:\_AUTOMATION_\activity\Records\2026-08-03\TradePlus Execution_12-21-03\recording_12-21-03.mp4
+2026-08-03 12:21:03 [INFO] automation: Launching target binary: D:\TradePlus\TradePlusX.exe
+[03/Aug/2026 12:21:03] INFO - Launching target binary: D:\TradePlus\TradePlusX.exe
+2026-08-03 12:21:09 [INFO] automation: Performing login for username: 'JATIN'
+[03/Aug/2026 12:21:09] INFO - Performing login for username: 'JATIN'
+DEBUG: Attempting login with Username: 'JATIN' (Length: 5)
+Clicking and focusing Username field...
+Typing username...
+Clicking and focusing Password field...
+Typing password...
+Clicking Login Button...
+2026-08-03 12:21:24 [INFO] automation: Discovered 4 sub-pipeline step(s) across 1 parent menu block(s).
+[03/Aug/2026 12:21:24] INFO - Discovered 4 sub-pipeline step(s) across 1 parent menu block(s).
+2026-08-03 12:21:24 [INFO] automation: --- Processing step: control_center ---
+[03/Aug/2026 12:21:24] INFO - --- Processing step: control_center ---
+ 🖲️ Accessing Application Menu: Utilities -> Control Center
+ ✓ Menu accessed successfully via selection engine path.
+Waiting for Control Center window to initialize and render (Timeout: 10 min)...
+  ✓ Control Center window located on attempt 1: handle=461606
+Waiting for Control Center window to initialize and render (Timeout: 10 min)...
+  ✓ Control Center window located on attempt 1: handle=461606
+
+Starting File Imports grid scan...
+  [ALERT INTERCEPT] Modal target dialog identified. Extracting text strings...
+  [ALERT INTERCEPT] Inspected Text Content: ' 80 z 0 b w c h m l u t e vb6 department : id : status : subject : from :'
+    ✓ Dynamically read button control from pop-up: Class='WindowsForms10.BUTTON.app.0.141b42a_r7_ad1', Title='80'
+  [REPORT POPUP] Found: 'File Import Report for 10/02/2026' handle=724046
+
+Starting File Imports grid scan...
+  [ALERT INTERCEPT] Modal target dialog identified. Extracting text strings...
+  [ALERT INTERCEPT] Inspected Text Content: ' 80 z 0 b w c h m l u t e vb6 department : id : status : subject : from :'
+    ✓ Dynamically read button control from pop-up: Class='WindowsForms10.BUTTON.app.0.141b42a_r7_ad1', Title='80'
+  [REPORT POPUP] Found: 'File Import Report for 10/02/2026' handle=1379622
+  [ALERT INTERCEPT] Modal target dialog identified. Extracting text strings...
+  [ALERT INTERCEPT] Inspected Text Content: ' 80 z 0 b w c h m l u t e vb6 department : id : status : subject : from :'
+    ✓ Dynamically read button control from pop-up: Class='WindowsForms10.BUTTON.app.0.141b42a_r7_ad1', Title='80'
+  [REPORT POPUP] Found: 'File Import Report for 10/02/2026' handle=4393736
+Waiting for Control Center window to initialize and render (Timeout: 10 min)...
+  ✓ Control Center window located on attempt 1: handle=461606
+Waiting for Control Center window to initialize and render (Timeout: 10 min)...
+  ✓ Control Center window located on attempt 1: handle=461606
+Clicking Proceed inside Processes Grid mapping...
+  [REPORT POPUP] Found: 'File Import Report for 10/02/2026' handle=265210
+  [ALERT INTERCEPT] Modal target dialog identified. Extracting text strings...
+  [ALERT INTERCEPT] Inspected Text Content: ' 80 z 0 b w c h m l u t e vb6 department : id : status : subject : from :'
+    ✓ Dynamically read button control from pop-up: Class='WindowsForms10.BUTTON.app.0.141b42a_r7_ad1', Title='80'
+ControlCenterPage dynamic sequencing suite processing completed successfully.
+Waiting for Control Center window to initialize and render (Timeout: 10 min)...
+  ✓ Control Center window located on attempt 1: handle=461606
+2026-08-03 12:25:46 [INFO] automation: --- Processing step: demat_processes ---
+[03/Aug/2026 12:25:46] INFO - --- Processing step: demat_processes ---
+ 🖲️ Accessing Application Menu: Utilities -> Demat Processes
+ ✓ Menu accessed successfully via selection engine path.
+Configuring checkboxes via AutomationId...
+  [CHECKBOX] 'Show Detail Before Process' already CHECKED — no change
+  [CHECKBOX] 'One by One Processing' set to CHECKED
+  [CHECKBOX] 'Pay-In' already CHECKED — no change
+  [CHECKBOX] 'Pay-Out' set to UNCHECKED
+Setting Date value to: 11/02/2026
+Date Selected: 11/02/2026
+Targeting Settlement Name: NQ2026013
+Direct selection failed: No cell starting with 'NQ' found in grid.. Using coordinate fallback...
+Settlement prefix 'NQ' confirmed via coordinate fallback.
+  [DIALOG WAIT] Waiting up to 6s for 'Are You Sure?' dialog...
+  [DIALOG WAIT] No Yes/No dialog appeared within 6s. Continuing to Fetch.
+  [DEMAT CHECK] Grid already has data ('DP Holding Early Pay-in'). Skipping Fetch.
+Scanning for target: 'Demat Auto Entries'...
+  Row 0: 'DP Holding Early Pay-in'
+  Row 1: 'Demat Reco (Speede)'
+  Row 2: 'Demat Reco (NSDL SOT)'
+  Row 3: 'Demat Reco (NSDL SOT - UDIFF)'
+  Row 4: 'DP Holding Early Pay-in(DDPI)'
+  Row 5: 'Demat Reco (DP57)'
+  Row 6: 'Demat Reco (COD - UDIFF)'
+  Row 7: 'Demat Reco (DP89)'
+  Row 8: 'Demat Reco (Speede)'
+  Row 9: 'Demat Reco (NSDL SOT)'
+  Row 10: 'Demat Reco (NSDL SOT - UDIFF)'
+  Row 11: 'Demat Reco (eDIS/BlockMechanism)'
+  Row 12: 'Demat Reco (DP57)'
+  Row 13: 'Demat Reco (DP89)'
+  Row 14: 'Generate Direct Payout (DPC/CPD) file'
+  Row 15: 'Early Pay-In during Market hours'
+  Row 16: 'Early Pay-In during Market hours(DDPI)'
+  Row 17: 'Demat Reco (Speede)'
+  Row 18: 'Demat Reco (NSDL SOT)'
+  Row 19: 'Demat Reco (NSDL SOT - UDIFF)'
+  Row 20: 'Demat Reco (DP57)'
+  Row 21: 'Demat Reco (DP89)'
+  Row 22: 'Demat Auto Entries'
+  ✓ Found 'Demat Auto Entries' at row 22
+  Process button clicked at (363, 491)
+Checking for intermediate Demat confirmation views...
+  [ALERT INTERCEPT] Report generation popup captured: handle=65912. Clearing via direct Win32 message loop...
+    ⚠ Dialog still present. Dispatching hardware virtual key message hooks...
+    ✓ Confirmation modal dismissed successfully.
+  [MONITOR] Action confirmed. Tracking RichEdit console text outputs...
+  [MONITOR] Console isolated structurally at absolute monitor screen: (1228, 335)
+  [MONITOR] Entering dynamic execution tracking loop...
+  [MONITOR] ✓ 'Process Completed' phrase tracked in execution console. Continuing workflow.
+Finishing workflow...
+Closing Demat Processes window...
+  Closed ✓
+2026-08-03 12:26:43 [INFO] automation: --- Processing step: pledge_management ---
+[03/Aug/2026 12:26:43] INFO - --- Processing step: pledge_management ---
+ 🖲️ Accessing Application Menu: Utilities -> Pledge Management
+ ✓ Menu accessed successfully via selection engine path.
+   [PLEDGE] Locating Tab Control via AutomationId='tabMain'...
+   [PLEDGE] Natively selecting 'Manage' tab...
+   [PLEDGE] Locating target drop-down control via AutomationId='cmbManage'...
+   [PLEDGE] Natively selecting item: 'Un Pledge'
+2026-08-03 12:27:16 [INFO] automation: --- Processing step: demat_processes ---
+[03/Aug/2026 12:27:16] INFO - --- Processing step: demat_processes ---
+ 🖲️ Accessing Application Menu: Utilities -> Demat Processes
+ ✓ Menu accessed successfully via selection engine path.
+Configuring checkboxes via AutomationId...
+  [CHECKBOX] 'Show Detail Before Process' already CHECKED — no change
+  [CHECKBOX] 'One by One Processing' set to CHECKED
+  [CHECKBOX] 'Pay-In' already CHECKED — no change
+  [CHECKBOX] 'Pay-Out' set to UNCHECKED
+Setting Date value to: 11/02/2026
+Date Selected: 11/02/2026
+Targeting Settlement Name: NQ2026013
+Direct selection failed: No cell starting with 'NQ' found in grid.. Using coordinate fallback...
+Settlement prefix 'NQ' confirmed via coordinate fallback.
+  [DIALOG WAIT] Waiting up to 6s for 'Are You Sure?' dialog...
+  [DIALOG WAIT] No Yes/No dialog appeared within 6s. Continuing to Fetch.
+  [DEMAT CHECK] Grid already has data ('DP Holding Early Pay-in'). Skipping Fetch.
+Scanning for target: 'Pay-In(POA)'...
+  Row 0: 'DP Holding Early Pay-in'
+  Row 1: 'Demat Reco (Speede)'
+  Row 2: 'Demat Reco (NSDL SOT)'
+  Row 3: 'Demat Reco (NSDL SOT - UDIFF)'
+  Row 4: 'DP Holding Early Pay-in(DDPI)'
+  Row 5: 'Demat Reco (DP57)'
+  Row 6: 'Demat Reco (COD - UDIFF)'
+  Row 7: 'Demat Reco (DP89)'
+  Row 8: 'Demat Reco (Speede)'
+  Row 9: 'Demat Reco (NSDL SOT)'
+  Row 10: 'Demat Reco (NSDL SOT - UDIFF)'
+  Row 11: 'Demat Reco (eDIS/BlockMechanism)'
+  Row 12: 'Demat Reco (DP57)'
+  Row 13: 'Demat Reco (DP89)'
+  Row 14: 'Generate Direct Payout (DPC/CPD) file'
+  Row 15: 'Early Pay-In during Market hours'
+  Row 16: 'Early Pay-In during Market hours(DDPI)'
+  Row 17: 'Demat Reco (Speede)'
+  Row 18: 'Demat Reco (NSDL SOT)'
+  Row 19: 'Demat Reco (NSDL SOT - UDIFF)'
+  Row 20: 'Demat Reco (DP57)'
+  Row 21: 'Demat Reco (DP89)'
+  Row 22: 'Demat Auto Entries'
+  Row 23: 'Inter Settlement'
+  Row 24: 'Ben To Pool'
+  Row 25: 'Ben To Pool'
+  Row 26: 'Pay-In(POA)'
+  ✓ Found 'Pay-In(POA)' at row 26
+  Process button clicked at (363, 491)
+Checking for intermediate Demat confirmation views...
+  [ALERT INTERCEPT] Report generation popup captured: handle=65914. Clearing via direct Win32 message loop...
+    ⚠ Dialog still present. Dispatching hardware virtual key message hooks...
+    ✓ Confirmation modal dismissed successfully.
+  [MONITOR] Action confirmed. Tracking RichEdit console text outputs...
+  [MONITOR] Console isolated structurally at absolute monitor screen: (1228, 335)
+  [MONITOR] Entering dynamic execution tracking loop...
+  [MONITOR] ✓ 'Process Completed' phrase tracked in execution console. Continuing workflow.
+Finishing workflow...
+Closing Demat Processes window...
+  Closed ✓
+2026-08-03 12:28:14 [INFO] automation: TradePlus pipeline completed successfully.
+[03/Aug/2026 12:28:14] INFO - TradePlus pipeline completed successfully.
+2026-08-03 12:28:14 [INFO] automation: 'auto_close' is enabled. Attempting to close TradePlusX...
+[03/Aug/2026 12:28:14] INFO - 'auto_close' is enabled. Attempting to close TradePlusX...
+2026-08-03 12:28:16 [INFO] automation: Finalizing TradePlus execution recorder...
+[03/Aug/2026 12:28:16] INFO - Finalizing TradePlus execution recorder...
+2026-08-03 12:28:16 [INFO] automation: Screen recording stopped and finalized successfully: D:\_AUTOMATION_\activity\Records\2026-08-03\TradePlus Execution_12-21-03\recording_12-21-03.mp4
+[03/Aug/2026 12:28:16] INFO - Screen recording stopped and finalized successfully: D:\_AUTOMATION_\activity\Records\2026-08-03\TradePlus Execution_12-21-03\recording_12-21-03.mp4
+[2026-08-03 12:28:16] [INFO] ✅ Success: Process_01 executed successfully.
+[2026-08-03 12:28:16] [INFO] ✓ Summary log entry recorded safely at D:\_AUTOMATION_\activity\schedule_log\log.json
+[2026-08-03 12:28:16] [INFO] 📧 Sending Manager Summary Email to 'jatingori124@gmail.com' via smtp.gmail.com:587...
+[2026-08-03 12:28:22] [INFO] ✅ Manager Status Email successfully dispatched to 'jatingori124@gmail.com'
+[2026-08-03 12:28:22] [INFO] 🏁 Task 'Process_01' finished. [1/1 completed]
+[2026-08-03 12:28:23] [INFO] 🎉 All active scheduled tasks completed cleanly. Exiting daemon process.
+[2026-08-03 12:28:25] [INFO] 👋 Manager execution finished. Terminating script.
